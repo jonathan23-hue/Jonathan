@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">My Portfo<span>lio</span></div>
+        
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="burger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+        <div class="home-content">
+            <div class="text">
+                <h3>Hi, I'm</h3>
+                <h1>Jonathan Rivero</h1>
+                <p>Aspiring Web Developer | CS Student</p>
+            </div>
+            <div class="image">
+                <img src="image/me.png" alt="Jonathan Rivero">
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2 class="title">My Projects</h2>
+        <div class="projects-container">
+            
+            <div class="project-card">
+                <img src="image/project1.png" alt="Mini Robot Tank">
+                <div class="project-info">
+                    <h3>Mini Robot Tank</h3>
+                    <p>A project in Embedded System using Arduino. This project is a mini robot tank that can be controlled using a smartphone via Bluetooth. It has obstacle avoidance and can be used for educational purposes.</p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="image/project2.png" alt="LitMath Heroes">
+                <div class="project-info">
+                    <h3>LitMath Heroes</h3>
+                    <p>A game prototype project in Entrepreneurial mind. This project is a mobile game that combines literacy and mathematics in an engaging educational experience.</p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="image/project3.png" alt="Fishing Log & Catch Record">
+                <div class="project-info">
+                    <h3>Fishing Log & Catch Record</h3>
+                    <p>A mini project in Object-Oriented Programming (OOP). This project helps fishermen log and record their fishing activities and catch records.</p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="image/project4.png" alt="Community Tricycle Fare Calculator">
+                <div class="project-info">
+                    <h3>Community Tricycle Fare Calculator</h3>
+                    <p>Another mini project in Object-Oriented Programming (OOP). This project calculates different fare based on distance and passenger like students, senior citizens, and adults.<br> So the fare is calculated based on the distance and the type of passenger.</p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <video src="image/Litmath Heroes Prototype.mp4" width="400" alt="LitMath Heroes Pitching" controls>
+                </video>
+                <div class="project-info">
+                    <h3>LitMath Heroes Pitching</h3>
+                    <p>A short explanation of the LitMath Heroes game prototype. This video showcases the game's concept and features and it works as expected.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="title">About Me</h2>
+        <div class="about-content">
+            <div class="about-img">
+                <img src="image/me.png" alt="About">
+            </div>
+            <div class="about-text">
+                <h3>I am a Computer Science Student</h3>
+                <p>Hello! I am currently a 2nd-year Computer Science student. I am a aspiring web developer and programmer. I like how system work and understanding languages like Python, Java, and C language.<br>I want to contribute to innovative projects and continue learning and exploring in the world of web development.</br></p>
+                <p>Feel free to reach out to me!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="title">Contact Me</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="info-box">
+                    <i class="fas fa-envelope"></i>
+                    <span>jr7824931@gmail.com</span>
+                </div>
+                <div class="info-box">
+                    <i class="fas fa-phone"></i>
+                    <span>+63 907 965 2408</span>
+                </div>
+                <div class="info-box">
+                    <i class="fas fa-map-marker"></i>
+                    <span>Bayugan City, Philippines</span>
+                </div>
+                
+                <div class="social">
+                    <a href="https://facebook.com/Nathan.uv" target="_blank"><i class="fab fa-facebook"></i></a>
+                    <a href="https://www.instagram.com/na_than_baguio/" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://mail.google.com/mail/u/0/#inbox" target="_blank"><i class="fab fa-google"></i></a>
+                </div>
+            </div>
+
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+</body>
+</html>
